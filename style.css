@@ -1,0 +1,58 @@
+body{
+    padding: 100px;
+}
+.text-color{
+    color: brown;
+}
+ .animation-text {
+      font-size: 50px;
+      font-weight: bold;
+      color: rgb(139, 28, 0);
+      display: inline-block;
+      animation: moveIn 2s ease-in-out; /* animation চালু হবে */
+    }
+    @keyframes moveIn {
+      0% {
+        transform: translateX(-100%); /* বাইরে থেকে আসবে */
+        opacity: 0;
+      }
+      50% {
+        transform: translateX(20px); /* একটু সামনে আসবে */
+        opacity: 1;
+      }
+      70% {
+        transform: translateX(-10px); /* হালকা পিছাবে */
+      }
+      100% {
+        transform: translateX(0); /* শেষ অবস্থানে থাকবে */
+      }
+    }
+
+.submit-area{
+    margin-top: 50px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px gray;
+}
+.btn-success{
+    margin-top: 15px;
+}
+#transaction-area{
+    display: none;
+}
+.status{
+    margin: 0 20px;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+.deposit{
+    
+    background-color: slateblue;
+}
+.withdraw{
+    background-color: lightsalmon;
+}
+.balance{
+    background-color: orange;
+}
